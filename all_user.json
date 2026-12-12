@@ -5,12 +5,12 @@
         "password": "FINEbank.IO",
         "cards": {
             "card-01": {
-                "number": "3574 3635 4042 0545",
-                "accaunt_number": "GE92IO0000000034691554",
-                "money": 101000.0,
+                "number": "1849 7143 2861 0205",
+                "accaunt_number": "GE82IO0000000466189104",
+                "money": 94000.0,
                 "bank_name": "mastercard",
                 "account_type": "credit card",
-                "code": "7891",
+                "code": "2666",
                 "transaction": {
                     "transaction-to-someone": {},
                     "all": {},
@@ -20,16 +20,16 @@
         },
         "profile": "https://cdn-icons-png.flaticon.com/512/219/219983.png",
         "goal": {
-            "target": 300000,
-            "curent": 100000
+            "target": 70000,
+            "curent": 400
         },
         "notification": {
             "read": true,
             "message": {
-                "11/08/2025": [
+                "02/09/2025": [
                     "Congratulations! You've received $100000 from the FINEbank.IO for signing up!"
                 ],
-                "11/08/2025 18:53": "You received $1000.0 from lamara"
+                "10/10/2025 21:55": "You received $4000.0 from Luka"
             }
         },
         "transactions": {
@@ -37,7 +37,7 @@
                 "FINEbank.IO": {
                     "send_money": 100000,
                     "reason": "registration",
-                    "date": "11/08/2025"
+                    "date": "02/09/2025"
                 }
             },
             "expenses": {},
@@ -45,12 +45,12 @@
                 "FINEbank.IO": {
                     "send_money": 100000,
                     "reason": "registration",
-                    "date": "11/08/2025"
+                    "date": "02/09/2025"
                 }
             }
         },
         "expenses_breakdown": {
-            "08/2025": {
+            "09/2025": {
                 "house": 0,
                 "food": 0,
                 "transportation": 0,
@@ -60,7 +60,7 @@
             }
         },
         "revenue_breakdown": {
-            "08/2025": {
+            "09/2025": {
                 "saves": 0,
                 "salary": 0,
                 "other": 100000
@@ -68,17 +68,17 @@
         }
     },
     {
-        "name": "lamara",
+        "name": "Ana",
         "email": "puturidzeana0210@gmail.com",
         "password": "123456789",
         "cards": {
             "card-01": {
-                "number": "1098 5143 2840 5391",
-                "accaunt_number": "GE30IO0000000927405048",
-                "money": 9000.0,
+                "number": "6339 8453 8817 5204",
+                "accaunt_number": "GE98IO0000000153908323",
+                "money": 20000.0,
                 "bank_name": "mastercard",
                 "account_type": "credit card",
-                "code": "6806",
+                "code": "9299",
                 "transaction": {
                     "transaction-to-someone": {},
                     "all": {},
@@ -94,9 +94,10 @@
         "notification": {
             "read": true,
             "message": {
-                "11/08/2025": [
+                "02/09/2025": [
                     "Congratulations! You've received $10000 from the FINEbank.IO for signing up!"
-                ]
+                ],
+                "02/09/2025 23:29": "You received $5000.0 from Ana"
             }
         },
         "transactions": {
@@ -104,7 +105,7 @@
                 "FINEbank.IO": {
                     "send_money": 10000,
                     "reason": "registration",
-                    "date": "11/08/2025"
+                    "date": "02/09/2025"
                 }
             },
             "expenses": {},
@@ -112,12 +113,12 @@
                 "FINEbank.IO": {
                     "send_money": 10000,
                     "reason": "registration",
-                    "date": "11/08/2025"
+                    "date": "02/09/2025"
                 }
             }
         },
         "expenses_breakdown": {
-            "08/2025": {
+            "09/2025": {
                 "house": 0,
                 "food": 0,
                 "transportation": 0,
@@ -127,7 +128,74 @@
             }
         },
         "revenue_breakdown": {
-            "08/2025": {
+            "09/2025": {
+                "saves": 0,
+                "salary": 0,
+                "other": 10000
+            }
+        }
+    },
+    {
+        "name": "Luka",
+        "email": "lukagogokhia345@gmail.com",
+        "password": "123456789",
+        "cards": {
+            "card-01": {
+                "number": "1264 9001 1251 7357",
+                "accaunt_number": "GE30IO0000000936025352",
+                "money": 6000.0,
+                "bank_name": "mastercard",
+                "account_type": "credit card",
+                "code": "3639",
+                "transaction": {
+                    "transaction-to-someone": {},
+                    "all": {},
+                    "transaction-from-someone": {}
+                }
+            }
+        },
+        "profile": "https://cdn-icons-png.flaticon.com/512/219/219983.png",
+        "goal": {
+            "target": 30000,
+            "curent": 10000
+        },
+        "notification": {
+            "read": true,
+            "message": {
+                "10/10/2025": [
+                    "Congratulations! You've received $10000 from the FINEbank.IO for signing up!"
+                ]
+            }
+        },
+        "transactions": {
+            "revenue": {
+                "FINEbank.IO": {
+                    "send_money": 10000,
+                    "reason": "registration",
+                    "date": "10/10/2025"
+                }
+            },
+            "expenses": {},
+            "all": {
+                "FINEbank.IO": {
+                    "send_money": 10000,
+                    "reason": "registration",
+                    "date": "10/10/2025"
+                }
+            }
+        },
+        "expenses_breakdown": {
+            "10/2025": {
+                "house": 0,
+                "food": 0,
+                "transportation": 0,
+                "entertainment": 0,
+                "shopping": 0,
+                "others": 0
+            }
+        },
+        "revenue_breakdown": {
+            "10/2025": {
                 "saves": 0,
                 "salary": 0,
                 "other": 10000
